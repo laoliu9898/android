@@ -1,0 +1,6 @@
+{
+  "name": "龙破剧场",
+  "description": "沉浸式国风武侠玄幻剧场剧集播放器",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
